@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "vecon",
+	"version": "${version}",
+	"name": "VeCon Economy",
+	"description": "Экономическая система с валютой VeCoin",
+	"authors": [
+		"Vezun4ek"
+	],
+	"license": "MIT",
+	"icon": "assets/vecon/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.vezun4ek.vecon.VeConMod"
+		],
+		"client": [
+			"com.vezun4ek.vecon.VeConClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"fabric-api": "*",
+		"minecraft": "~1.20.1"
+	}
+}
